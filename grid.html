@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Grid</title>
+<style>
+  body { font-family: sans-serif; margin: 20px; }
+  .layout {
+    display: grid;
+    grid-template-columns: 160px 1fr;
+    grid-template-areas:
+      "side head"
+      "side main";
+    gap: 10px;
+  }
+  header { grid-area: head; background: #0b2e4a; color: white; padding: 10px; }
+  aside { grid-area: side; background: #e5f0fb; padding: 10px; }
+  main { grid-area: main; padding: 10px; }
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 10px;
+    margin-top: 20px;
+  }
+  .gallery div { background: #c2410c; color: white; padding: 20px; text-align: center; }
+</style>
+</head>
+<body>
+  <div class="layout">
+    <header>Technovate 2026</header>
+    <aside>Events<br>Register<br>Contact</aside>
+    <main>Schedule and details go here.</main>
+  </div>
+  <div class="gallery">
+    <div>Hackathon</div>
+    <div>CTF</div>
+    <div>Robotics</div>
+    <div>Workshops</div>
+  </div>
+</body>
+</html>

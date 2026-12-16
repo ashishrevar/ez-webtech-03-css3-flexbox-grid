@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Flexbox</title>
+<style>
+  body { font-family: sans-serif; margin: 20px; }
+  nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    background: #0b2e4a;
+    margin: 0; padding: 10px 20px;
+  }
+  nav a { color: white; text-decoration: none; }
+  .cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 20px;
+  }
+  .card {
+    flex: 1 1 200px;
+    padding: 16px;
+    background: #e5f0fb;
+    border-radius: 6px;
+  }
+</style>
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="#">Events</a></li>
+      <li><a href="#">Register</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="cards">
+    <div class="card"><h3>Hackathon</h3><p>24-hour build sprint.</p></div>
+    <div class="card"><h3>Capture the Flag</h3><p>Beginner-friendly CTF.</p></div>
+    <div class="card"><h3>Robotics Demo</h3><p>Live arena matches.</p></div>
+  </div>
+</body>
+</html>
